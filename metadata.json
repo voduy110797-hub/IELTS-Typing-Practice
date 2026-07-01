@@ -1,0 +1,6 @@
+{
+  "name": "IELTS Typing Practice",
+  "description": "A typing practice app where host can upload IELTS writing paragraphs, and students can practice typing them with real-time speed, accuracy tracking, countdown timers, metrics reports, and leaderboard exporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
